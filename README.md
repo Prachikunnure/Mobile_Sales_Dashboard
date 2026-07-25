@@ -1,4 +1,4 @@
-<img width="1908" height="893" alt="image" src="https://github.com/user-attachments/assets/d7bada56-ca84-40cd-8730-070e3137dc95" /># Mobile_Sales_Dashboard
+
 # 📱 Mobile Sales Dashboard | Power BI
 
 ## 📌 Project Overview
